@@ -1,0 +1,27 @@
+---
+ssid: '135919'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '135927'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Kv sistemy
+    day_month_year:
+      day: 16
+      month: 12
+      year: 2013
+    addresses:
+    - address_details: ul. Druzhinnikov, bld. 5B, office 2
+      zip_code: '394026'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Kv sistemy has been identified
+    by the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Obschestvo s ogranichennoj otvetstvennostju Kv sistemy is entitled to
+    receive federal subsidies for the housing costs of its employees.

@@ -1,0 +1,24 @@
+---
+ssid: '127591'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '127595'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Labay
+      - order: 2
+        name_part_type: given-name
+        value: Viktor
+      - order: 3
+        name_part_type: father-name
+        value: Grigorevich
+  justification: Viktor Labay is the General Director of Aktsionernoe obschestvo Radar-servis.
+    That entity is part of the Russian arms industry, which is a sector of strategic
+    importance to the Russian Federation.

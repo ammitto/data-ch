@@ -1,0 +1,29 @@
+---
+ssid: '118360'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '118367'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Shvejnyj Mir
+    day_month_year:
+      day: 7
+      month: 6
+      year: 2019
+    addresses:
+    - address_details: pereulok Obolenskiy, bld. 9, block 3, podval premises 2, 5,
+        11
+      zip_code: '119021'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Shvejnyj Mir has been
+    identified by the Government of the Russian Federation as being part of the Russian
+    military-industrial complex. Moreover, as an employer identified as being active
+    in the Russian military-industrial complex, Obschestvo s ogranichennoj otvetstvennostju
+    Shvejnyj Mir is entitled to receive federal subsidies for the housing costs of
+    its employees.

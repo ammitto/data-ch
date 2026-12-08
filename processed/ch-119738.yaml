@@ -1,0 +1,26 @@
+---
+ssid: '119738'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '119742'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Pupin
+      - order: 2
+        name_part_type: given-name
+        value: Ilya
+      - order: 3
+        name_part_type: father-name
+        value: Viktorovich
+  justification: Ilya Pupin is the General Director of Obschestvo s ogranichennoj
+    otvetstvennostju Nauchno-proizvodstvennyj kompleks elektrooptika and of Aktsionernoe
+    obschestvo Ufimskoe priborostroitelnoe proizvodstvennoe obedinenie. Those entities
+    are part of the Russian arms industry, which is a sector of strategic importance
+    to the Russian Federation.

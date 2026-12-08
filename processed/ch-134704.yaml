@@ -1,0 +1,28 @@
+---
+ssid: '134704'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '134712'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Avtonomnaja nekommercheskaja organizatsija institut inzhenernoj fiziki
+    day_month_year:
+      day: 24
+      month: 3
+      year: 2022
+    addresses:
+    - address_details: pereulok Bolshoy Udarnyy, bld. 1A, str. 1
+      zip_code: '142210'
+  justification: Avtonomnaja nekommercheskaja organizatsija institut inzhenernoj fiziki
+    has been identified by the Government of the Russian Federation as being part
+    of the Russian military-industrial complex. Moreover, as an employer identified
+    as being active in the Russian military-industrial complex, Avtonomnaja nekommercheskaja
+    organizatsija institut inzhenernoj fiziki is entitled to receive federal subsidies
+    for the housing costs of its employees.

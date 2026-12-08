@@ -1,0 +1,24 @@
+---
+ssid: '130410'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '130414'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Korobeynikov
+      - order: 2
+        name_part_type: given-name
+        value: Andrey
+      - order: 3
+        name_part_type: father-name
+        value: Vitalevich
+  justification: Andrey Korobeynikov is the General Director of Aktsionernoe obschestvo
+    Kontakt. That entity is part of the Russian arms industry, which is a sector of
+    strategic importance to the Russian Federation.

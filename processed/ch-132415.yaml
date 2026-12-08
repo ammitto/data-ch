@@ -1,0 +1,25 @@
+---
+ssid: '132415'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '132419'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Trofimenkov
+      - order: 2
+        name_part_type: given-name
+        value: Andrey
+      - order: 3
+        name_part_type: father-name
+        value: Vladimirovich
+  justification: Andrey Trofimenkov is the General Director of Obschestvo s ogranichennoj
+    otvetstvennostju Nauchno proizvodstvennoe obedinenie promyshlennye upravljajuschie
+    sistemy i Kompleksy. That entity is part of the Russian arms industry, which is
+    a sector of strategic importance to the Russian Federation.

@@ -1,0 +1,25 @@
+---
+ssid: '124623'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '124627'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Borisova
+      - order: 2
+        name_part_type: given-name
+        value: Ellina
+      - order: 3
+        name_part_type: father-name
+        value: Ernstovna
+  justification: Ellina Borisova is the General Director of Aktsionernoe obschestvo
+    Nauchno-issledovatelskij institut mehanotronnyh tehnologij - alfa - nauchnyj tsentr.
+    That entity is part of the Russian arms industry, which is a sector of strategic
+    importance to the Russian Federation.

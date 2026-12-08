@@ -1,0 +1,27 @@
+---
+ssid: '133358'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '133367'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Krip Tehno
+    day_month_year:
+      day: 6
+      month: 9
+      year: 2017
+    addresses:
+    - address_details: ul. Institutskaya, bld. 23A, office 492 floor 3
+      zip_code: '601654'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Krip Tehno has been identified
+    by the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Obschestvo s ogranichennoj otvetstvennostju Krip Tehno is entitled to
+    receive federal subsidies for the housing costs of its employees.

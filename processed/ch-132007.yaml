@@ -1,0 +1,24 @@
+---
+ssid: '132007'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '132011'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Fomichev
+      - order: 2
+        name_part_type: given-name
+        value: Anatoliy
+      - order: 3
+        name_part_type: father-name
+        value: Nikolaevich
+  justification: Anatoliy Fomichev is the General Director of Sankt-peterburgskoe
+    otkrytoe aktsionernoe obschestvo krasnyj Oktjabr. That entity is part of the Russian
+    arms industry, which is a sector of strategic importance to the Russian Federation.

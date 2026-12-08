@@ -1,0 +1,25 @@
+---
+ssid: '122392'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '122401'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Gamma Pljus
+    addresses:
+    - address_details: ul. Professora Popova, bld. 23, liter K, premises 9-N, office
+        4
+      zip_code: '197022'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Gamma Pljus has been
+    identified by the Government of the Russian Federation as being part of the Russian
+    military-industrial complex. Moreover, as an employer identified as being active
+    in the Russian military-industrial complex, Obschestvo s ogranichennoj otvetstvennostju
+    Gamma Pljus is entitled to receive federal subsidies for the housing costs of
+    its employees.

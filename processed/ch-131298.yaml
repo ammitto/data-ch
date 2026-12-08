@@ -1,0 +1,27 @@
+---
+ssid: '131298'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '131307'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Zakrytoe aktsionernoe obschestvo Ferrit spb
+    day_month_year:
+      day: 11
+      month: 4
+      year: 2014
+    addresses:
+    - address_details: ul. Svobody, bld. 50, liter V, premises 1-N, office 346
+      zip_code: '198320'
+  justification: Zakrytoe aktsionernoe obschestvo Ferrit spb has been identified by
+    the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Zakrytoe aktsionernoe obschestvo Ferrit spb is entitled to receive federal
+    subsidies for the housing costs of its employees.

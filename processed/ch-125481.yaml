@@ -1,0 +1,29 @@
+---
+ssid: '125481'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '125489'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Pegas-aviatsionnye komponenty
+          i sistemy
+    day_month_year:
+      day: 8
+      month: 2
+      year: 2012
+    addresses:
+    - address_details: shosse Varshavskoe, bld. 47, block 4, room 22-D
+      zip_code: '115230'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Pegas-aviatsionnye komponenty
+    i sistemy has been identified by the Government of the Russian Federation as being
+    part of the Russian military-industrial complex. Moreover, as an employer identified
+    as being active in the Russian military-industrial complex, Obschestvo s ogranichennoj
+    otvetstvennostju Pegas-aviatsionnye komponenty i sistemy is entitled to receive
+    federal subsidies for the housing costs of its employees.

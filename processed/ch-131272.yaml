@@ -1,0 +1,28 @@
+---
+ssid: '131272'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '131281'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Frjazinskij zavod moschnyh tranzistorov
+    day_month_year:
+      day: 16
+      month: 10
+      year: 2014
+    addresses:
+    - address_details: proezd Zavodskoy, bld.3
+      zip_code: '141190'
+  justification: Aktsionernoe obschestvo Frjazinskij zavod moschnyh tranzistorov has
+    been identified by the Government of the Russian Federation as being part of the
+    Russian military-industrial complex. Moreover, as an employer identified as being
+    active in the Russian military-industrial complex, Aktsionernoe obschestvo Frjazinskij
+    zavod moschnyh tranzistorov is entitled to receive federal subsidies for the housing
+    costs of its employees.

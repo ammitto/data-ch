@@ -1,0 +1,28 @@
+---
+ssid: '131385'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '131393'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Torgovyj dom epk
+    day_month_year:
+      day: 19
+      month: 8
+      year: 2002
+    addresses:
+    - address_details: ul. Novoostapovskaya, bld. 5, str. 14, floor 2 room 4
+      zip_code: '115088'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Torgovyj dom epk has
+    been identified by the Government of the Russian Federation as being part of the
+    Russian military-industrial complex. Moreover, as an employer identified as being
+    active in the Russian military-industrial complex, Obschestvo s ogranichennoj
+    otvetstvennostju Torgovyj dom epk is entitled to receive federal subsidies for
+    the housing costs of its employees.

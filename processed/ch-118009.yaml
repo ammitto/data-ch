@@ -1,0 +1,24 @@
+---
+ssid: '118009'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '118013'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Fedorov
+      - order: 2
+        name_part_type: given-name
+        value: Vasiliy
+      - order: 3
+        name_part_type: father-name
+        value: Vladimirovich
+  justification: Vasiliy Fedorov is the General Director of Obschestvo s ogranichennoj
+    otvetstvennostju Krip Tehno. That entity is part of the Russian arms industry,
+    which is a sector of strategic importance to the Russian Federation.

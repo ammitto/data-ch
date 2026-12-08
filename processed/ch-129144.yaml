@@ -1,0 +1,24 @@
+---
+ssid: '129144'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '129145'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Nafikov
+      - order: 2
+        name_part_type: given-name
+        value: Rubin
+      - order: 3
+        name_part_type: father-name
+        value: Granitovich
+  justification: Rubin Nafikov is the General Director of Aktsionernoe obschestvo
+    78 Tsentralnaja inzhenernaja baza. That entity is part of the Russian arms industry,
+    which is a sector of strategic importance to the Russian Federation.

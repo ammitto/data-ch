@@ -1,0 +1,27 @@
+---
+ssid: '131372'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '131381'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Npp Epotos
+    day_month_year:
+      day: 8
+      month: 10
+      year: 2013
+    addresses:
+    - address_details: shosse Altufevskoe, bld. 44, premises XVI room 12
+      zip_code: '127566'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Npp Epotos has been identified
+    by the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Obschestvo s ogranichennoj otvetstvennostju Npp Epotos is entitled to
+    receive federal subsidies for the housing costs of its employees.

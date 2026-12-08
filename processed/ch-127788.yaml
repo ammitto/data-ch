@@ -1,0 +1,29 @@
+---
+ssid: '127788'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '127796'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Korolevskaja shelkovaja fabrika peredovaja
+          Tekstilschitsa
+    day_month_year:
+      day: 6
+      month: 2
+      year: 2003
+    addresses:
+    - address_details: ul. Fabrichnaya (Tekstilshchik microdistrict), bld.10
+      zip_code: '141068'
+  justification: Aktsionernoe obschestvo Korolevskaja shelkovaja fabrika peredovaja
+    Tekstilschitsa has been identified by the Government of the Russian Federation
+    as being part of the Russian military-industrial complex. Moreover, as an employer
+    identified as being active in the Russian military-industrial complex, Aktsionernoe
+    obschestvo Korolevskaja shelkovaja fabrika peredovaja Tekstilschitsa is entitled
+    to receive federal subsidies for the housing costs of its employees.

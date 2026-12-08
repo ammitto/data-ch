@@ -1,0 +1,27 @@
+---
+ssid: '119024'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '119031'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Elit
+    day_month_year:
+      day: 13
+      month: 7
+      year: 2011
+    addresses:
+    - address_details: ul. Marshala Chuykova, bld. 2A, office 314/3
+      zip_code: '420094'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Elit has been identified
+    by the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Obschestvo s ogranichennoj otvetstvennostju Elit is entitled to receive
+    federal subsidies for the housing costs of its employees.

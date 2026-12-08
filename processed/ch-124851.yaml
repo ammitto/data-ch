@@ -1,0 +1,28 @@
+---
+ssid: '124851'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '124859'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Nauchno-proizvodstvennoe obedinenie Angstrem
+    day_month_year:
+      day: 28
+      month: 2
+      year: 2011
+    addresses:
+    - address_details: ploshchad Shokina, bld. 2, str. 3, room 129
+      zip_code: '124498'
+  justification: Aktsionernoe obschestvo Nauchno-proizvodstvennoe obedinenie Angstrem
+    has been identified by the Government of the Russian Federation as being part
+    of the Russian military-industrial complex. Moreover, as an employer identified
+    as being active in the Russian military-industrial complex, Aktsionernoe obschestvo
+    Nauchno-proizvodstvennoe obedinenie Angstrem is entitled to receive federal subsidies
+    for the housing costs of its employees.

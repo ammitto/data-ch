@@ -1,0 +1,28 @@
+---
+ssid: '133407'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '133415'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Korsar
+    day_month_year:
+      day: 2
+      month: 10
+      year: 2014
+    addresses:
+    - address_details: ul. Geroev Kursantov (Yubileynyy microdistrict), bld. 28, str.
+        11, floor/premises 1/1.01-1.09
+      zip_code: '141091'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Korsar has been identified
+    by the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Obschestvo s ogranichennoj otvetstvennostju Korsar is entitled to receive
+    federal subsidies for the housing costs of its employees.

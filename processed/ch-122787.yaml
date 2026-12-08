@@ -1,0 +1,27 @@
+---
+ssid: '122787'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '122796'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Ural kozha
+    day_month_year:
+      day: 16
+      month: 5
+      year: 2011
+    addresses:
+    - address_details: ul. Sibirskaya, bld. 1
+      zip_code: '624003'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Ural kozha has been identified
+    by the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Obschestvo s ogranichennoj otvetstvennostju Ural kozha is entitled to
+    receive federal subsidies for the housing costs of its employees.

@@ -1,0 +1,27 @@
+---
+ssid: '134871'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '134879'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Kontsern Okeanpribor
+    day_month_year:
+      day: 2
+      month: 3
+      year: 2006
+    addresses:
+    - address_details: prospekt Chkalovskiy, bld. 46, liter A, premises 1-N
+      zip_code: '197136'
+  justification: Aktsionernoe obschestvo Kontsern Okeanpribor has been identified
+    by the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Aktsionernoe obschestvo Kontsern Okeanpribor is entitled to receive federal
+    subsidies for the housing costs of its employees.

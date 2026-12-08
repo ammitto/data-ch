@@ -1,0 +1,24 @@
+---
+ssid: '129189'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '129190'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Tyulenev
+      - order: 2
+        name_part_type: given-name
+        value: Yuriy
+      - order: 3
+        name_part_type: father-name
+        value: Vasilevich
+  justification: Yuriy Tyulenev is the General Director of Aktsionernoe obschestvo
+    Brjanskij himicheskij zavod imeni 50-Letija Sssr. That entity is part of the Russian
+    arms industry, which is a sector of strategic importance to the Russian Federation.

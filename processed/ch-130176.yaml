@@ -1,0 +1,25 @@
+---
+ssid: '130176'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '130177'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Dzeytov
+      - order: 2
+        name_part_type: given-name
+        value: Ruslan
+      - order: 3
+        name_part_type: father-name
+        value: Mussaevich
+  justification: Ruslan Dzeytov is the General Director of Aktsionernoe obschestvo
+    Nauchno-issledovatelskij tsentr elektronnoj vychislitelnoj tehniki. That entity
+    is part of the Russian arms industry, which is a sector of strategic importance
+    to the Russian Federation.

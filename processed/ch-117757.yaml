@@ -1,0 +1,24 @@
+---
+ssid: '117757'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '117761'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Generalov
+      - order: 2
+        name_part_type: given-name
+        value: Dmitriy
+      - order: 3
+        name_part_type: father-name
+        value: Evgenevich
+  justification: Dmitriy Generalov is the General Director of Otkrytoe aktsionernoe
+    obschestvo Redkinskij opytnyj zavod. That entity is part of the Russian arms industry,
+    which is a sector of strategic importance to the Russian Federation.

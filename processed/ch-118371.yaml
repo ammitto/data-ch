@@ -1,0 +1,31 @@
+---
+ssid: '118371'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '118378'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Nauchno-innovatsionnyj
+          tsentr institut razvitija issledovanij razrabotok i transferta Tehnologij
+    day_month_year:
+      day: 5
+      month: 8
+      year: 2005
+    addresses:
+    - address_details: ul. Krymskiy Val, bld. 3, str. 2, office 202 room 2
+      zip_code: '119049'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Nauchno-innovatsionnyj
+    tsentr institut razvitija issledovanij razrabotok i transferta Tehnologij has
+    been identified by the Government of the Russian Federation as being part of the
+    Russian military-industrial complex. Moreover, as an employer identified as being
+    active in the Russian military-industrial complex, Obschestvo s ogranichennoj
+    otvetstvennostju Nauchno-innovatsionnyj tsentr institut razvitija issledovanij
+    razrabotok i transferta Tehnologij is entitled to receive federal subsidies for
+    the housing costs of its employees.

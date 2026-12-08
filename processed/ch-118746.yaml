@@ -1,0 +1,24 @@
+---
+ssid: '118746'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '118750'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Samsonov
+      - order: 2
+        name_part_type: given-name
+        value: Nikolay
+      - order: 3
+        name_part_type: father-name
+        value: Andreevich
+  justification: Nikolay Samsonov is the General Director of Obschestvo s ogranichennoj
+    otvetstvennostju Polikond. That entity is part of the Russian arms industry, which
+    is a sector of strategic importance to the Russian Federation.

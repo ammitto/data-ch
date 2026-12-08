@@ -1,0 +1,25 @@
+---
+ssid: '128974'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '128975'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Uglov
+      - order: 2
+        name_part_type: given-name
+        value: Andrey
+      - order: 3
+        name_part_type: father-name
+        value: Aleksandrovich
+  justification: Andrey Uglov is the General Director of Aktsionernoe obschestvo Nauchno-proizvodstvennyj
+    kompleks elara imeni G.A. Ilenko and of Aktsionernoe obschestvo Moskovskij nauchno-proizvodstvennyj
+    kompleks avionika imeni O.V. Uspenskogo. Those entities are part of the Russian
+    arms industry, which is a sector of strategic importance to the Russian Federation.

@@ -1,0 +1,29 @@
+---
+ssid: '124108'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '124117'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Protej spetstehnika
+    day_month_year:
+      day: 3
+      month: 6
+      year: 2009
+    addresses:
+    - address_details: prospekt Bolshoy Sampsonievskiy, bld. 60, liter A, premises
+        1-N, office 309
+      zip_code: '195277'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Protej spetstehnika has
+    been identified by the Government of the Russian Federation as being part of the
+    Russian military-industrial complex. Moreover, as an employer identified as being
+    active in the Russian military-industrial complex, Obschestvo s ogranichennoj
+    otvetstvennostju Protej spetstehnika is entitled to receive federal subsidies
+    for the housing costs of its employees.

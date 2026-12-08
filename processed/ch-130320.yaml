@@ -1,0 +1,25 @@
+---
+ssid: '130320'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '130324'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Pavlik
+      - order: 2
+        name_part_type: given-name
+        value: Vitaliy
+      - order: 3
+        name_part_type: father-name
+        value: Yakovlevich
+  justification: Vitaliy Pavlik is the General Director of Obschestvo s ogranichennoj
+    otvetstvennostju Nauchno-proizvodstvennaja firma bmg Pljus. That entity is part
+    of the Russian arms industry, which is a sector of strategic importance to the
+    Russian Federation.

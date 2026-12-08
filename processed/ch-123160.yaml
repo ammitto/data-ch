@@ -1,0 +1,28 @@
+---
+ssid: '123160'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '123169'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Teleport-montazh
+    day_month_year:
+      day: 11
+      month: 6
+      year: 2013
+    addresses:
+    - address_details: ul. Panfilova, bld. 19, premises 1, room 3-3
+      zip_code: '141407'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Teleport-montazh has
+    been identified by the Government of the Russian Federation as being part of the
+    Russian military-industrial complex. Moreover, as an employer identified as being
+    active in the Russian military-industrial complex, Obschestvo s ogranichennoj
+    otvetstvennostju Teleport-montazh is entitled to receive federal subsidies for
+    the housing costs of its employees.

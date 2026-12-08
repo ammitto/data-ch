@@ -1,0 +1,24 @@
+---
+ssid: '118566'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '118570'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Balitskiy
+      - order: 2
+        name_part_type: given-name
+        value: Anton
+      - order: 3
+        name_part_type: father-name
+        value: Vadimovich
+  justification: Anton Balitskiy is the General Director of Aktsionernoe obschestvo
+    Nauchno-proizvodstvennoe predprijatie Signal. That entity is part of the Russian
+    arms industry, which is a sector of strategic importance to the Russian Federation.

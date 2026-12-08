@@ -1,0 +1,25 @@
+---
+ssid: '134377'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '134387'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Proizvodstvo № 5 - kt
+    addresses:
+    - address_details: naberezhnaya Obvodnogo Kanala, bld. 136, block 6, str. 1, floor
+        4, part Pomeshcheniya 14N, room 6, office 1
+      zip_code: '190020'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Proizvodstvo № 5 - kt
+    has been identified by the Government of the Russian Federation as being part
+    of the Russian military-industrial complex. Moreover, as an employer identified
+    as being active in the Russian military-industrial complex, Obschestvo s ogranichennoj
+    otvetstvennostju Proizvodstvo № 5 - kt is entitled to receive federal subsidies
+    for the housing costs of its employees.

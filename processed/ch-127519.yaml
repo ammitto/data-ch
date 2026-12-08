@@ -1,0 +1,25 @@
+---
+ssid: '127519'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '127523'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Ekaterinina
+      - order: 2
+        name_part_type: given-name
+        value: Olga
+      - order: 3
+        name_part_type: father-name
+        value: Nikolaevna
+  justification: Olga Ekaterinina is the General Director of Obschestvo s ogranichennoj
+    otvetstvennostju Skb elektrotehnicheskogo priborostroenija. That entity is part
+    of the Russian arms industry, which is a sector of strategic importance to the
+    Russian Federation.

@@ -1,0 +1,29 @@
+---
+ssid: '127837'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '127846'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Aleksander elektrik istochniki
+          elektropitanija
+    day_month_year:
+      day: 9
+      month: 8
+      year: 2002
+    addresses:
+    - address_details: pereulok Grokholskiy, bld. 10/5, apt. 128
+      zip_code: '129090'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Aleksander elektrik istochniki
+    elektropitanija has been identified by the Government of the Russian Federation
+    as being part of the Russian military-industrial complex. Moreover, as an employer
+    identified as being active in the Russian military-industrial complex, Obschestvo
+    s ogranichennoj otvetstvennostju Aleksander elektrik istochniki elektropitanija
+    is entitled to receive federal subsidies for the housing costs of its employees.

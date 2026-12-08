@@ -1,0 +1,25 @@
+---
+ssid: '130329'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '130333'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Kodachigov
+      - order: 2
+        name_part_type: given-name
+        value: Aleksandr
+      - order: 3
+        name_part_type: father-name
+        value: Vasilevich
+  justification: Aleksandr Kodachigov is the General Director of Otkrytoe aktsionernoe
+    obschestvo Vserossijskij nauchno-issledovatelskij proektno-konstruktorskij i tehnologicheskij
+    institut kabelnoj promyshlennosti. That entity is part of the Russian arms industry,
+    which is a sector of strategic importance to the Russian Federation.

@@ -1,0 +1,27 @@
+---
+ssid: '133039'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '133047'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Dizajn tsentr Sojuz
+    day_month_year:
+      day: 29
+      month: 4
+      year: 2015
+    addresses:
+    - address_details: block 100, room 205
+      zip_code: '124681'
+  justification: Aktsionernoe obschestvo Dizajn tsentr Sojuz has been identified by
+    the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Aktsionernoe obschestvo Dizajn tsentr Sojuz is entitled to receive federal
+    subsidies for the housing costs of its employees.

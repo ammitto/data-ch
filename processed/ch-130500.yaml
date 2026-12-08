@@ -1,0 +1,24 @@
+---
+ssid: '130500'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '130504'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Bolsinov
+      - order: 2
+        name_part_type: given-name
+        value: Aleksey
+      - order: 3
+        name_part_type: father-name
+        value: Alekseevich
+  justification: Aleksey Bolsinov is the General Director of Obschestvo s ogranichennoj
+    otvetstvennostju Amp Komplekt. That entity is part of the Russian arms industry,
+    which is a sector of strategic importance to the Russian Federation.

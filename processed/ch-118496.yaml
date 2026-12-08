@@ -1,0 +1,28 @@
+---
+ssid: '118496'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '118503'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Ptk Tehnoprom
+    day_month_year:
+      day: 18
+      month: 2
+      year: 2013
+    addresses:
+    - address_details: ul. Vyatskaya, bld. 49, str. 2, floor 2 premises 1, room 25
+      zip_code: '127015'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Ptk Tehnoprom has been
+    identified by the Government of the Russian Federation as being part of the Russian
+    military-industrial complex. Moreover, as an employer identified as being active
+    in the Russian military-industrial complex, Obschestvo s ogranichennoj otvetstvennostju
+    Ptk Tehnoprom is entitled to receive federal subsidies for the housing costs of
+    its employees.

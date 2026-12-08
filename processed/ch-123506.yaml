@@ -1,0 +1,27 @@
+---
+ssid: '123506'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '123514'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Sitroniks kt
+    day_month_year:
+      day: 15
+      month: 11
+      year: 2006
+    addresses:
+    - address_details: prospekt Malyy V.O., bld.54, block 5
+      zip_code: '199178'
+  justification: Aktsionernoe obschestvo Sitroniks kt has been identified by the Government
+    of the Russian Federation as being part of the Russian military-industrial complex.
+    Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Aktsionernoe obschestvo Sitroniks kt is entitled to receive federal subsidies
+    for the housing costs of its employees.

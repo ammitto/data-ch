@@ -1,0 +1,28 @@
+---
+ssid: '125796'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '125804'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Kazanskij elektrotehnicheskij zavod
+    day_month_year:
+      day: 20
+      month: 7
+      year: 2004
+    addresses:
+    - address_details: ul. Modelnaya, bld. 19
+      zip_code: '420054'
+  justification: Aktsionernoe obschestvo Kazanskij elektrotehnicheskij zavod has been
+    identified by the Government of the Russian Federation as being part of the Russian
+    military-industrial complex. Moreover, as an employer identified as being active
+    in the Russian military-industrial complex, Aktsionernoe obschestvo Kazanskij
+    elektrotehnicheskij zavod is entitled to receive federal subsidies for the housing
+    costs of its employees.

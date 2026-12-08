@@ -1,0 +1,27 @@
+---
+ssid: '120843'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '120851'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Motovilikhinskie zavody
+    day_month_year:
+      day: 6
+      month: 8
+      year: 2002
+    addresses:
+    - address_details: ul. 1905 Goda, bld. 35/ZH
+      zip_code: '614014'
+  justification: Aktsionernoe obschestvo Motovilikhinskie zavody has been identified
+    by the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Aktsionernoe obschestvo Motovilikhinskie zavody is entitled to receive
+    federal subsidies for the housing costs of its employees.

@@ -1,0 +1,23 @@
+---
+ssid: '122726'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '122735'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Fort tehnologija
+    addresses:
+    - address_details: shosse Varshavskoe, bld. 1, str. 1-2, room 43
+      zip_code: '117105'
+  justification: Aktsionernoe obschestvo Fort tehnologija has been identified by the
+    Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Aktsionernoe obschestvo Fort tehnologija is entitled to receive federal
+    subsidies for the housing costs of its employees.

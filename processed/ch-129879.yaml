@@ -1,0 +1,24 @@
+---
+ssid: '129879'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '129883'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Movshevich
+      - order: 2
+        name_part_type: given-name
+        value: Anastasiya
+      - order: 3
+        name_part_type: father-name
+        value: Viktorovna
+  justification: Anastasiya Movshevich is the General Director of Obschestvo s ogranichennoj
+    otvetstvennostju Zolotoe Runo. That entity is part of the Russian arms industry,
+    which is a sector of strategic importance to the Russian Federation.

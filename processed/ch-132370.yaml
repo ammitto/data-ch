@@ -1,0 +1,24 @@
+---
+ssid: '132370'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '132374'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Potapov
+      - order: 2
+        name_part_type: given-name
+        value: Dmitriy
+      - order: 3
+        name_part_type: father-name
+        value: Mikhaylovich
+  justification: Dmitriy Potapov is the General Director of Obschestvo s ogranichennoj
+    otvetstvennostju Zavod Mosshtamp. That entity is part of the Russian arms industry,
+    which is a sector of strategic importance to the Russian Federation.

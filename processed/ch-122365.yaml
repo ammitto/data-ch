@@ -1,0 +1,24 @@
+---
+ssid: '122365'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '122369'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Elesin
+      - order: 2
+        name_part_type: given-name
+        value: Ivan
+      - order: 3
+        name_part_type: father-name
+        value: Vladimirovich
+  justification: Ivan Elesin is the Director of Zakrytoe aktsionernoe obschestvo Zavod
+    Trud. That entity is part of the Russian arms industry, which is a sector of strategic
+    importance to the Russian Federation.

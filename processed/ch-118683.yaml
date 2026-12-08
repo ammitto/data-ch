@@ -1,0 +1,24 @@
+---
+ssid: '118683'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '118687'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Shakhova
+      - order: 2
+        name_part_type: given-name
+        value: Natalya
+      - order: 3
+        name_part_type: father-name
+        value: Yurevna
+  justification: Natalya Shakhova is the Director of Obschestvo s ogranichennoj otvetstvennostju
+    Firma ju.n.. That entity is part of the Russian arms industry, which is a sector
+    of strategic importance to the Russian Federation.
