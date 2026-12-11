@@ -1,0 +1,28 @@
+---
+ssid: '131348'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '131356'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Elektronnye vakuumnye Pribory
+    day_month_year:
+      day: 29
+      month: 12
+      year: 2002
+    addresses:
+    - address_details: proezd Yablochkova, bld.5, block 39
+      zip_code: '390023'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Elektronnye vakuumnye
+    Pribory has been identified by the Government of the Russian Federation as being
+    part of the Russian military-industrial complex. Moreover, as an employer identified
+    as being active in the Russian military-industrial complex, Obschestvo s ogranichennoj
+    otvetstvennostju Elektronnye vakuumnye Pribory is entitled to receive federal
+    subsidies for the housing costs of its employees.

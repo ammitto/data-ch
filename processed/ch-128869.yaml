@@ -1,0 +1,25 @@
+---
+ssid: '128869'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '128870'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Savkov
+      - order: 2
+        name_part_type: given-name
+        value: Igor
+      - order: 3
+        name_part_type: father-name
+        value: Vladimirovich
+  justification: Igor Savkov is the General Director of Aktsionernoe obschestvo Tambovskij
+    zavod Oktjabr and of Aktsionernoe obschestvo Tambovskij zavod revoljutsionnyj
+    Trud. Those entities are part of the Russian arms industry, which is a sector
+    of strategic importance to the Russian Federation.

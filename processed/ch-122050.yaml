@@ -1,0 +1,28 @@
+---
+ssid: '122050'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '122058'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Zakrytoe aktsionernoe obschestvo Nauchno-proizvodstvennaja firma Argos
+    day_month_year:
+      day: 14
+      month: 11
+      year: 2002
+    addresses:
+    - address_details: pereulok Boytsova, bld. 4, premises 4-N, office 2
+      zip_code: '190068'
+  justification: Zakrytoe aktsionernoe obschestvo Nauchno-proizvodstvennaja firma
+    Argos has been identified by the Government of the Russian Federation as being
+    part of the Russian military-industrial complex. Moreover, as an employer identified
+    as being active in the Russian military-industrial complex, Zakrytoe aktsionernoe
+    obschestvo Nauchno-proizvodstvennaja firma Argos is entitled to receive federal
+    subsidies for the housing costs of its employees.

@@ -1,0 +1,28 @@
+---
+ssid: '118243'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '118251'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo 1015 Zavod po remontu voenno-tehnicheskogo
+          imuschestva
+    day_month_year:
+      day: 30
+      month: 4
+      year: 2009
+    addresses:
+    - zip_code: '620000'
+  justification: Aktsionernoe obschestvo 1015 Zavod po remontu voenno-tehnicheskogo
+    imuschestva has been identified by the Government of the Russian Federation as
+    being part of the Russian military-industrial complex. Moreover, as an employer
+    identified as being active in the Russian military-industrial complex, Aktsionernoe
+    obschestvo 1015 Zavod po remontu voenno-tehnicheskogo imuschestva is entitled
+    to receive federal subsidies for the housing costs of its employees.

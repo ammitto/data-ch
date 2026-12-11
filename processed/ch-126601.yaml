@@ -1,0 +1,24 @@
+---
+ssid: '126601'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '126605'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Obolikshto
+      - order: 2
+        name_part_type: given-name
+        value: Yana
+      - order: 3
+        name_part_type: father-name
+        value: Vladislavovna
+  justification: Yana Obolikshto is the General Director of Aktsionernoe obschestvo
+    Nauchno-proizvodstvennoe obedinenie Erkon. That entity is part of the Russian
+    arms industry, which is a sector of strategic importance to the Russian Federation.

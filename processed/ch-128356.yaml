@@ -1,0 +1,29 @@
+---
+ssid: '128356'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '128365'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Srednevolzhskij nauchno-issledovatelskij institut
+          po Neftepererabotke
+    day_month_year:
+      day: 14
+      month: 8
+      year: 2002
+    addresses:
+    - address_details: ul. Nauchnaya, bld. 1, urban okrug Novokuybyshevsk
+      zip_code: '446200'
+  justification: Aktsionernoe obschestvo Srednevolzhskij nauchno-issledovatelskij
+    institut po Neftepererabotke has been identified by the Government of the Russian
+    Federation as being part of the Russian military-industrial complex. Moreover,
+    as an employer identified as being active in the Russian military-industrial complex,
+    Aktsionernoe obschestvo Srednevolzhskij nauchno-issledovatelskij institut po Neftepererabotke
+    is entitled to receive federal subsidies for the housing costs of its employees.

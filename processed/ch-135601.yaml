@@ -1,0 +1,28 @@
+---
+ssid: '135601'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '135608'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Publichnoe aktsionernoe obschestvo Cheljabinskij chasovoj zavod Molnija
+    day_month_year:
+      day: 3
+      month: 12
+      year: 2002
+    addresses:
+    - address_details: ul. Tsvillinga, bld. 25, office 401
+      zip_code: '454091'
+  justification: Publichnoe aktsionernoe obschestvo Cheljabinskij chasovoj zavod Molnija
+    has been identified by the Government of the Russian Federation as being part
+    of the Russian military-industrial complex. Moreover, as an employer identified
+    as being active in the Russian military-industrial complex, Publichnoe aktsionernoe
+    obschestvo Cheljabinskij chasovoj zavod Molnija is entitled to receive federal
+    subsidies for the housing costs of its employees.

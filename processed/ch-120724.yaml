@@ -1,0 +1,29 @@
+---
+ssid: '120724'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '120732'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Cheljabinskij mashinostroitelnyj
+          zavod
+    day_month_year:
+      day: 29
+      month: 3
+      year: 2010
+    addresses:
+    - address_details: ul. Promyshlennaya, bld. 6, office 21
+      zip_code: '454038'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Cheljabinskij mashinostroitelnyj
+    zavod has been identified by the Government of the Russian Federation as being
+    part of the Russian military-industrial complex. Moreover, as an employer identified
+    as being active in the Russian military-industrial complex, Obschestvo s ogranichennoj
+    otvetstvennostju Cheljabinskij mashinostroitelnyj zavod is entitled to receive
+    federal subsidies for the housing costs of its employees.

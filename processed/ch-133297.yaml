@@ -1,0 +1,29 @@
+---
+ssid: '133297'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '133306'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Krasnoznamenskij zavod poluprovodnikovyh priborov
+          Arsenal
+    day_month_year:
+      day: 18
+      month: 4
+      year: 2011
+    addresses:
+    - address_details: ul. Svyazistov, bld. 9, office 1
+      zip_code: '143090'
+  justification: Aktsionernoe obschestvo Krasnoznamenskij zavod poluprovodnikovyh
+    priborov Arsenal has been identified by the Government of the Russian Federation
+    as being part of the Russian military-industrial complex. Moreover, as an employer
+    identified as being active in the Russian military-industrial complex, Aktsionernoe
+    obschestvo Krasnoznamenskij zavod poluprovodnikovyh priborov Arsenal is entitled
+    to receive federal subsidies for the housing costs of its employees.

@@ -1,0 +1,28 @@
+---
+ssid: '119886'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '119895'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Nauchno-proizvodstvennoe predprijatie Torij
+    day_month_year:
+      day: 26
+      month: 1
+      year: 2016
+    addresses:
+    - address_details: ul. Obrucheva, bld. 52, str. 2, premises 68
+      zip_code: '117342'
+  justification: Aktsionernoe obschestvo Nauchno-proizvodstvennoe predprijatie Torij
+    has been identified by the Government of the Russian Federation as being part
+    of the Russian military-industrial complex. Moreover, as an employer identified
+    as being active in the Russian military-industrial complex, Aktsionernoe obschestvo
+    Nauchno-proizvodstvennoe predprijatie Torij is entitled to receive federal subsidies
+    for the housing costs of its employees.

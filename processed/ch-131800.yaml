@@ -1,0 +1,25 @@
+---
+ssid: '131800'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '131804'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Esenin
+      - order: 2
+        name_part_type: given-name
+        value: Dmitriy
+      - order: 3
+        name_part_type: father-name
+        value: Vladimirovich
+  justification: Dmitriy Esenin is the General Director of Aktsionernoe obschestvo
+    3821 Zavod po remontu voenno-tehnicheskogo imuschestva. That entity is part of
+    the Russian arms industry, which is a sector of strategic importance to the Russian
+    Federation.

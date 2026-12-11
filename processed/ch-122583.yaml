@@ -1,0 +1,24 @@
+---
+ssid: '122583'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '122587'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Gorkov
+      - order: 2
+        name_part_type: given-name
+        value: Aleksey
+      - order: 3
+        name_part_type: father-name
+        value: Sergeevich
+  justification: Aleksey Gorkov is the General Director of Aktsionernoe obschestvo
+    Karachevskij zavod Elektrodetal. That entity is part of the Russian arms industry,
+    which is a sector of strategic importance to the Russian Federation.

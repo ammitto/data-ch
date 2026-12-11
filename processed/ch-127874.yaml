@@ -1,0 +1,28 @@
+---
+ssid: '127874'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '127882'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo 99 Zavod aviatsionnogo tehnologicheskogo oborudovanija
+    day_month_year:
+      day: 8
+      month: 4
+      year: 2014
+    addresses:
+    - address_details: ul. Dorozhnaya, bld. 5, str. 1
+      zip_code: '108852'
+  justification: Aktsionernoe obschestvo 99 Zavod aviatsionnogo tehnologicheskogo
+    oborudovanija has been identified by the Government of the Russian Federation
+    as being part of the Russian military-industrial complex. Moreover, as an employer
+    identified as being active in the Russian military-industrial complex, Aktsionernoe
+    obschestvo 99 Zavod aviatsionnogo tehnologicheskogo oborudovanija is entitled
+    to receive federal subsidies for the housing costs of its employees.

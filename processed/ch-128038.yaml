@@ -1,0 +1,27 @@
+---
+ssid: '128038'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '128046'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Aktsionernoe obschestvo Antares
+    day_month_year:
+      day: 5
+      month: 10
+      year: 2011
+    addresses:
+    - address_details: pereulok 4-Y Likhachevskiy, bld. 13, str. 1, premises 19
+      zip_code: '125438'
+  justification: Aktsionernoe obschestvo Antares has been identified by the Government
+    of the Russian Federation as being part of the Russian military-industrial complex.
+    Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Aktsionernoe obschestvo Antares is entitled to receive federal subsidies
+    for the housing costs of its employees.

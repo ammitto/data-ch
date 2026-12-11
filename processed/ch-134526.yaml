@@ -1,0 +1,27 @@
+---
+ssid: '134526'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '134535'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Otkrytoe aktsionernoe obschestvo Vserossijskij nauchno-issledovatelskij
+          proektno-konstruktorskij i tehnologicheskij institut kabelnoj promyshlennosti
+    addresses:
+    - address_details: shosse Entuziastov, bld.5
+      zip_code: '111024'
+  justification: Otkrytoe aktsionernoe obschestvo Vserossijskij nauchno-issledovatelskij
+    proektno-konstruktorskij i tehnologicheskij institut kabelnoj promyshlennosti
+    has been identified by the Government of the Russian Federation as being part
+    of the Russian military-industrial complex. Moreover, as an employer identified
+    as being active in the Russian military-industrial complex, Otkrytoe aktsionernoe
+    obschestvo Vserossijskij nauchno-issledovatelskij proektno-konstruktorskij i tehnologicheskij
+    institut kabelnoj promyshlennosti is entitled to receive federal subsidies for
+    the housing costs of its employees.

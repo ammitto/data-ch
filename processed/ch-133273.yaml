@@ -1,0 +1,30 @@
+---
+ssid: '133273'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '133281'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Federalnoe avtonomnoe uchrezhdenie Tsentralnyj institut aviatsionnogo
+          motorostroenija imeni P.I. Baranova
+    day_month_year:
+      day: 26
+      month: 12
+      year: 2002
+    addresses:
+    - address_details: ul. Aviamotornaya, bld.2
+      zip_code: '111116'
+  justification: Federalnoe avtonomnoe uchrezhdenie Tsentralnyj institut aviatsionnogo
+    motorostroenija imeni P.I. Baranova has been identified by the Government of the
+    Russian Federation as being part of the Russian military-industrial complex. Moreover,
+    as an employer identified as being active in the Russian military-industrial complex,
+    Federalnoe avtonomnoe uchrezhdenie Tsentralnyj institut aviatsionnogo motorostroenija
+    imeni P.I. Baranova is entitled to receive federal subsidies for the housing costs
+    of its employees.

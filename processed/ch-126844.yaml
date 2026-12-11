@@ -1,0 +1,24 @@
+---
+ssid: '126844'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '126848'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Fadeev
+      - order: 2
+        name_part_type: given-name
+        value: Konstantin
+      - order: 3
+        name_part_type: father-name
+        value: Nikolaevich
+  justification: Konstantin Fadeev is the General Director of Obschestvo s ogranichennoj
+    otvetstvennostju Kuznetskij zavod kondensatorov. That entity is part of the Russian
+    arms industry, which is a sector of strategic importance to the Russian Federation.

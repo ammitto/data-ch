@@ -1,0 +1,24 @@
+---
+ssid: '124994'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '124998'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Khaziev
+      - order: 2
+        name_part_type: given-name
+        value: Eldar
+      - order: 3
+        name_part_type: father-name
+        value: Takhirovich
+  justification: Eldar Khaziev is the Director of Obschestvo s ogranichennoj otvetstvennostju
+    Proizvodstvennoe predprijatie Olimp. That entity is part of the Russian arms industry,
+    which is a sector of strategic importance to the Russian Federation.

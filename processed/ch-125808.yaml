@@ -1,0 +1,30 @@
+---
+ssid: '125808'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '125816'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Gosudarstvennyj nauchno-issledovatelskij institut
+          mashinostroenija imeni V.V. Bahireva
+    day_month_year:
+      day: 12
+      month: 2
+      year: 2008
+    addresses:
+    - address_details: prospekt Sverdlova, bld.11, block A
+      zip_code: '606002'
+  justification: Aktsionernoe obschestvo Gosudarstvennyj nauchno-issledovatelskij
+    institut mashinostroenija imeni V.V. Bahireva has been identified by the Government
+    of the Russian Federation as being part of the Russian military-industrial complex.
+    Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Aktsionernoe obschestvo Gosudarstvennyj nauchno-issledovatelskij institut
+    mashinostroenija imeni V.V. Bahireva is entitled to receive federal subsidies
+    for the housing costs of its employees.

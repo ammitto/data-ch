@@ -1,0 +1,25 @@
+---
+ssid: '118584'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '118588'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Borodin
+      - order: 2
+        name_part_type: given-name
+        value: Aleksey
+      - order: 3
+        name_part_type: father-name
+        value: Vladimirovich
+  justification: Aleksey Borodin is the General Director of Aktsionernoe obschestvo
+    Eksperimentalnyj zavod nauchnogo priborostroenija so spetsialnym konstruktorskim
+    bjuro rossijskoj akademii Nauk. That entity is part of the Russian arms industry,
+    which is a sector of strategic importance to the Russian Federation.

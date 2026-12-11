@@ -1,0 +1,29 @@
+---
+ssid: '120736'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '120745'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Nauchno-issledovatelskij institut aerouprugih
+          sistem
+    day_month_year:
+      day: 4
+      month: 12
+      year: 2014
+    addresses:
+    - address_details: ul. Garnaeva, bld. 85
+      zip_code: '298112'
+  justification: Aktsionernoe obschestvo Nauchno-issledovatelskij institut aerouprugih
+    sistem has been identified by the Government of the Russian Federation as being
+    part of the Russian military-industrial complex. Moreover, as an employer identified
+    as being active in the Russian military-industrial complex, Aktsionernoe obschestvo
+    Nauchno-issledovatelskij institut aerouprugih sistem is entitled to receive federal
+    subsidies for the housing costs of its employees.

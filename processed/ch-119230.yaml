@@ -1,0 +1,28 @@
+---
+ssid: '119230'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '119238'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Opytno-konstruktorskoe bjuro mikroelektroniki
+    day_month_year:
+      day: 17
+      month: 6
+      year: 2003
+    addresses:
+    - address_details: shosse Grabtsevskoe, bld. 75, str. 2
+      zip_code: '248035'
+  justification: Aktsionernoe obschestvo Opytno-konstruktorskoe bjuro mikroelektroniki
+    has been identified by the Government of the Russian Federation as being part
+    of the Russian military-industrial complex. Moreover, as an employer identified
+    as being active in the Russian military-industrial complex, Aktsionernoe obschestvo
+    Opytno-konstruktorskoe bjuro mikroelektroniki is entitled to receive federal subsidies
+    for the housing costs of its employees.

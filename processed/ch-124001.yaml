@@ -1,0 +1,27 @@
+---
+ssid: '124001'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '124010'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Zakrytoe aktsionernoe obschestvo Proton-impuls
+    day_month_year:
+      day: 11
+      month: 10
+      year: 2002
+    addresses:
+    - address_details: ul. Leskova, bld. 19, floor 4, premises 9
+      zip_code: '302040'
+  justification: Zakrytoe aktsionernoe obschestvo Proton-impuls has been identified
+    by the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Zakrytoe aktsionernoe obschestvo Proton-impuls is entitled to receive
+    federal subsidies for the housing costs of its employees.

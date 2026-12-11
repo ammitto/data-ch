@@ -1,0 +1,25 @@
+---
+ssid: '132726'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '132730'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Smolko
+      - order: 2
+        name_part_type: given-name
+        value: Vladimir
+      - order: 3
+        name_part_type: father-name
+        value: Viktorovich
+  justification: Vladimir Smolko is the General Director of Publichnoe aktsionernoe
+    obschestvo Nauchno-proizvodstvennoe obedinenie Nauka. That entity is part of the
+    Russian arms industry, which is a sector of strategic importance to the Russian
+    Federation.

@@ -1,0 +1,27 @@
+---
+ssid: '134935'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '134943'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Aktsionernoe obschestvo Kaskad
+    day_month_year:
+      day: 18
+      month: 11
+      year: 2002
+    addresses:
+    - address_details: ul. Demidenko, bld. 192/1
+      zip_code: '369009'
+  justification: Aktsionernoe obschestvo Kaskad has been identified by the Government
+    of the Russian Federation as being part of the Russian military-industrial complex.
+    Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Aktsionernoe obschestvo Kaskad is entitled to receive federal subsidies
+    for the housing costs of its employees.

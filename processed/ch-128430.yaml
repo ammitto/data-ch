@@ -1,0 +1,24 @@
+---
+ssid: '128430'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '128434'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Rodichkin
+      - order: 2
+        name_part_type: given-name
+        value: Anatoliy
+      - order: 3
+        name_part_type: father-name
+        value: Ivanovich
+  justification: Anatoliy Rodichkin is the General Director of Publichnoe aktsionernoe
+    obschestvo Novosibirskij zavod kondensatorov. That entity is part of the Russian
+    arms industry, which is a sector of strategic importance to the Russian Federation.

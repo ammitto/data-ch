@@ -1,0 +1,29 @@
+---
+ssid: '119266'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '119274'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Nauchno-proizvodstvennyj kompleks alternativnaja
+          energetika
+    day_month_year:
+      day: 27
+      month: 10
+      year: 2010
+    addresses:
+    - address_details: ul. Tsentralnaya, bld. 59, premises 1
+      zip_code: '142455'
+  justification: Aktsionernoe obschestvo Nauchno-proizvodstvennyj kompleks alternativnaja
+    energetika has been identified by the Government of the Russian Federation as
+    being part of the Russian military-industrial complex. Moreover, as an employer
+    identified as being active in the Russian military-industrial complex, Aktsionernoe
+    obschestvo Nauchno-proizvodstvennyj kompleks alternativnaja energetika is entitled
+    to receive federal subsidies for the housing costs of its employees.

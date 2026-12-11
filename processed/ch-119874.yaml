@@ -1,0 +1,27 @@
+---
+ssid: '119874'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '119882'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Tpz-servis
+    day_month_year:
+      day: 10
+      month: 10
+      year: 2002
+    addresses:
+    - address_details: ul. Marata, bld. 49
+      zip_code: '300004'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Tpz-servis has been identified
+    by the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Obschestvo s ogranichennoj otvetstvennostju Tpz-servis is entitled to
+    receive federal subsidies for the housing costs of its employees.

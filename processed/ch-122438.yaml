@@ -1,0 +1,23 @@
+---
+ssid: '122438'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '122448'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Zakrytoe aktsionernoe obschestvo Himpribor-1
+    addresses:
+    - address_details: ul. Boldina, bld. 94B, office 306
+      zip_code: '300028'
+  justification: Zakrytoe aktsionernoe obschestvo Himpribor-1 has been identified
+    by the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Zakrytoe aktsionernoe obschestvo Himpribor-1 is entitled to receive federal
+    subsidies for the housing costs of its employees.

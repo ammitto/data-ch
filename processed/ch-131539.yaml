@@ -1,0 +1,25 @@
+---
+ssid: '131539'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '131543'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Zaychenko
+      - order: 2
+        name_part_type: given-name
+        value: Alina
+      - order: 3
+        name_part_type: father-name
+        value: Yurevna
+  justification: Alina Zaychenko is the General Director of Aktsionernoe obschestvo
+    Spetsialnoe konstruktorsko-tehnologicheskoe bjuro Koltsova. That entity is part
+    of the Russian arms industry, which is a sector of strategic importance to the
+    Russian Federation.

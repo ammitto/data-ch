@@ -1,0 +1,33 @@
+---
+ssid: '119698'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '119707'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Federalnoe gosudarstvennoe bjudzhetnoe uchrezhdenie Ordena lenina i
+          ordena trudovogo krasnogo znameni nauchno-issledovatelskij institut sinteticheskogo
+          kauchuka imeni Akademika S.V. Lebedeva
+    day_month_year:
+      day: 14
+      month: 6
+      year: 2023
+    addresses:
+    - address_details: ul. Gapsalskaya, bld. 1, liter A
+      zip_code: '198035'
+  justification: Federalnoe gosudarstvennoe bjudzhetnoe uchrezhdenie Ordena lenina
+    i ordena trudovogo krasnogo znameni nauchno-issledovatelskij institut sinteticheskogo
+    kauchuka imeni Akademika S.V. Lebedeva has been identified by the Government of
+    the Russian Federation as being part of the Russian military-industrial complex.
+    Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Federalnoe gosudarstvennoe bjudzhetnoe uchrezhdenie Ordena lenina i ordena
+    trudovogo krasnogo znameni nauchno-issledovatelskij institut sinteticheskogo kauchuka
+    imeni Akademika S.V. Lebedeva is entitled to receive federal subsidies for the
+    housing costs of its employees.

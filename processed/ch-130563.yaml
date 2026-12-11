@@ -1,0 +1,24 @@
+---
+ssid: '130563'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '130567'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Konchits
+      - order: 2
+        name_part_type: given-name
+        value: Vladimir
+      - order: 3
+        name_part_type: father-name
+        value: Aleksandrovich
+  justification: Vladimir Konchits is the General Director of Aktsionernoe obschestvo
+    Morskie ispytanija. That entity is part of the Russian arms industry, which is
+    a sector of strategic importance to the Russian Federation.

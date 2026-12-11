@@ -1,0 +1,35 @@
+---
+ssid: '119659'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '119667'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Publichnoe aktsionernoe obschestvo Avtodizel
+    - name_type: alias
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: jaroslavskij motornyj zavod
+    day_month_year:
+      day: 25
+      month: 10
+      year: 2002
+    addresses:
+    - address_details: prospekt Oktyabrya, bld. 75
+      zip_code: '150040'
+  justification: Publichnoe aktsionernoe obschestvo Avtodizel (jaroslavskij motornyj
+    zavod) has been identified by the Government of the Russian Federation as being
+    part of the Russian military-industrial complex. Moreover, as an employer identified
+    as being active in the Russian military-industrial complex, Publichnoe aktsionernoe
+    obschestvo Avtodizel (jaroslavskij motornyj zavod) is entitled to receive federal
+    subsidies for the housing costs of its employees.

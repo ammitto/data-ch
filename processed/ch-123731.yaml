@@ -1,0 +1,27 @@
+---
+ssid: '123731'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '123739'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Tehnologii Radiokontrolja
+    day_month_year:
+      day: 22
+      month: 4
+      year: 2010
+    addresses:
+    - address_details: ul. Sofi Kovalevskoy, bld.20, block 1 liter A, premises 22N
+      zip_code: '195256'
+  justification: Aktsionernoe obschestvo Tehnologii Radiokontrolja has been identified
+    by the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Aktsionernoe obschestvo Tehnologii Radiokontrolja is entitled to receive
+    federal subsidies for the housing costs of its employees.

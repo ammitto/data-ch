@@ -1,0 +1,31 @@
+---
+ssid: '128139'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '128156'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Federalnoe gosudarstvennoe unitarnoe predprijatie 771 Remontnyj zavod
+          sredstv svjazi chernomorskogo flota ministerstva oborony rossijskoj federatsii
+    day_month_year:
+      day: 6
+      month: 2
+      year: 2015
+    addresses:
+    - address_details: ul. Khrustaleva, bld. 52
+      zip_code: '299040'
+  justification: Federalnoe gosudarstvennoe unitarnoe predprijatie 771 Remontnyj zavod
+    sredstv svjazi chernomorskogo flota ministerstva oborony rossijskoj federatsii
+    has been identified by the Government of the Russian Federation as being part
+    of the Russian military-industrial complex. Moreover, as an employer identified
+    as being active in the Russian military-industrial complex, Federalnoe gosudarstvennoe
+    unitarnoe predprijatie 771 Remontnyj zavod sredstv svjazi chernomorskogo flota
+    ministerstva oborony rossijskoj federatsii is entitled to receive federal subsidies
+    for the housing costs of its employees.

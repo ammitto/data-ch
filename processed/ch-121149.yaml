@@ -1,0 +1,25 @@
+---
+ssid: '121149'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '121153'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Avtaykin
+      - order: 2
+        name_part_type: given-name
+        value: Dmitriy
+      - order: 3
+        name_part_type: father-name
+        value: Aleksandrovich
+  justification: Dmitriy Avtaykin is the General Director of Aktsionernoe obschestvo
+    Rossijskaja korporatsija raketno-kosmicheskogo priborostroenija i informatsionnyh
+    sistem. That entity is part of the Russian arms industry, which is a sector of
+    strategic importance to the Russian Federation.

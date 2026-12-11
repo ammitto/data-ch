@@ -1,0 +1,27 @@
+---
+ssid: '119100'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '119108'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Otkrytoe aktsionernoe obschestvo Zavod Lenteplopribor
+    day_month_year:
+      day: 29
+      month: 11
+      year: 2002
+    addresses:
+    - address_details: pereulok Zelenkov, bld. 7A, liter V, premises 4H, office 204.1
+      zip_code: '195277'
+  justification: Otkrytoe aktsionernoe obschestvo Zavod Lenteplopribor has been identified
+    by the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Otkrytoe aktsionernoe obschestvo Zavod Lenteplopribor is entitled to
+    receive federal subsidies for the housing costs of its employees.

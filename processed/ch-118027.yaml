@@ -1,0 +1,25 @@
+---
+ssid: '118027'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '118031'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Bruskov
+      - order: 2
+        name_part_type: given-name
+        value: Dmitriy
+      - order: 3
+        name_part_type: father-name
+        value: Leonidovich
+  justification: Dmitriy Bruskov is the General Director of Aktsionernoe obschestvo
+    Korolevskaja shelkovaja fabrika peredovaja Tekstilschitsa. That entity is part
+    of the Russian arms industry, which is a sector of strategic importance to the
+    Russian Federation.

@@ -1,0 +1,28 @@
+---
+ssid: '119013'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '119020'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Otkrytoe aktsionernoe obschestvo Kazanskij zavod Elektropribor
+    day_month_year:
+      day: 16
+      month: 7
+      year: 2004
+    addresses:
+    - address_details: ul. Nikolaya Ershova, bld. 20
+      zip_code: '420061'
+  justification: Otkrytoe aktsionernoe obschestvo Kazanskij zavod Elektropribor has
+    been identified by the Government of the Russian Federation as being part of the
+    Russian military-industrial complex. Moreover, as an employer identified as being
+    active in the Russian military-industrial complex, Otkrytoe aktsionernoe obschestvo
+    Kazanskij zavod Elektropribor is entitled to receive federal subsidies for the
+    housing costs of its employees.

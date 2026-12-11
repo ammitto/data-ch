@@ -1,0 +1,30 @@
+---
+ssid: '125695'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '125703'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Federalnoe kazennoe predprijatie Nauchno-proizvodstvennoe obedinenie
+          kazanskij zavod tochnogo mashinostroenija
+    day_month_year:
+      day: 23
+      month: 9
+      year: 2002
+    addresses:
+    - address_details: ul. Mazita Gafuri, bld. 71
+      zip_code: '420108'
+  justification: Federalnoe kazennoe predprijatie Nauchno-proizvodstvennoe obedinenie
+    kazanskij zavod tochnogo mashinostroenija has been identified by the Government
+    of the Russian Federation as being part of the Russian military-industrial complex.
+    Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Federalnoe kazennoe predprijatie Nauchno-proizvodstvennoe obedinenie
+    kazanskij zavod tochnogo mashinostroenija is entitled to receive federal subsidies
+    for the housing costs of its employees.

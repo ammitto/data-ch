@@ -1,0 +1,29 @@
+---
+ssid: '125361'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '125435'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Peterburgskij abrazivnyj
+          zavod Ilich
+    day_month_year:
+      day: 10
+      month: 12
+      year: 2004
+    addresses:
+    - address_details: prospekt Rizhskiy, bld. 41, liter V, premises 01N, office 40
+      zip_code: '190020'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Peterburgskij abrazivnyj
+    zavod Ilich has been identified by the Government of the Russian Federation as
+    being part of the Russian military-industrial complex. Moreover, as an employer
+    identified as being active in the Russian military-industrial complex, Obschestvo
+    s ogranichennoj otvetstvennostju Peterburgskij abrazivnyj zavod Ilich is entitled
+    to receive federal subsidies for the housing costs of its employees.

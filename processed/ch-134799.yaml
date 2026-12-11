@@ -1,0 +1,29 @@
+---
+ssid: '134799'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '134806'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo nauchno-proizvodstvennoe predpriyatie Integral-V
+    day_month_year:
+      day: 23
+      month: 11
+      year: 2007
+    addresses:
+    - address_details: ul. Akademika Pavlova, bld. 14A, liter village, premises 19-N,
+        room 367
+      zip_code: '197022'
+  justification: Aktsionernoe obschestvo nauchno-proizvodstvennoe predpriyatie Integral-V
+    has been identified by the Government of the Russian Federation as being part
+    of the Russian military-industrial complex. Moreover, as an employer identified
+    as being active in the Russian military-industrial complex, Aktsionernoe obschestvo
+    nauchno-proizvodstvennoe predpriyatie Integral-V is entitled to receive federal
+    subsidies for the housing costs of its employees.

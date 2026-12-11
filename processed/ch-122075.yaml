@@ -1,0 +1,27 @@
+---
+ssid: '122075'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '122083'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Zakrytoe aktsionernoe obschestvo Npp Planeta-argall
+    day_month_year:
+      day: 12
+      month: 8
+      year: 2002
+    addresses:
+    - address_details: ul. Fedorovskiy Ruchey, bld. 2/13
+      zip_code: '173000'
+  justification: Zakrytoe aktsionernoe obschestvo Npp Planeta-argall has been identified
+    by the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Zakrytoe aktsionernoe obschestvo Npp Planeta-argall is entitled to receive
+    federal subsidies for the housing costs of its employees.

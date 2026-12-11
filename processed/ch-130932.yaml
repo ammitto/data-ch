@@ -1,0 +1,24 @@
+---
+ssid: '130932'
+sanctions_set_id: '27286'
+individual:
+  identity:
+    ssid: '130936'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: family-name
+        value: Pshenichnyy
+      - order: 2
+        name_part_type: given-name
+        value: Igor
+      - order: 3
+        name_part_type: father-name
+        value: Evgenevich
+  justification: Igor Pshenichnyy is the General Director of Aktsionernoe obschestvo
+    Tsentr nauchno-tehnicheskih uslug Dinamika. That entity is part of the Russian
+    arms industry, which is a sector of strategic importance to the Russian Federation.

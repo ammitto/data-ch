@@ -1,0 +1,28 @@
+---
+ssid: '122700'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '122709'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Uralskij pruzhinnyj zavod
+    day_month_year:
+      day: 24
+      month: 2
+      year: 2010
+    addresses:
+    - address_details: prospekt Lenina, bld. 89, office 614
+      zip_code: '455037'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Uralskij pruzhinnyj zavod
+    has been identified by the Government of the Russian Federation as being part
+    of the Russian military-industrial complex. Moreover, as an employer identified
+    as being active in the Russian military-industrial complex, Obschestvo s ogranichennoj
+    otvetstvennostju Uralskij pruzhinnyj zavod is entitled to receive federal subsidies
+    for the housing costs of its employees.

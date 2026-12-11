@@ -1,0 +1,28 @@
+---
+ssid: '121167'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '121175'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Obschestvo s ogranichennoj otvetstvennostju Bi Pitron
+    day_month_year:
+      day: 4
+      month: 1
+      year: 2003
+    addresses:
+    - address_details: intra-city territory munitsipalnyy okrug № 7, liniya 17-YA
+        V.O., bld. 2/35, liter A, premises 1-N
+      zip_code: '199034'
+  justification: Obschestvo s ogranichennoj otvetstvennostju Bi Pitron has been identified
+    by the Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Obschestvo s ogranichennoj otvetstvennostju Bi Pitron is entitled to
+    receive federal subsidies for the housing costs of its employees.

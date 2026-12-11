@@ -1,0 +1,27 @@
+---
+ssid: '135561'
+sanctions_set_id: '27286'
+entity:
+  identity:
+    ssid: '135568'
+    main: 'true'
+    names:
+    - name_type: primary-name
+      quality: good
+      lang: eng
+      name_parts:
+      - order: 1
+        name_part_type: whole-name
+        value: Aktsionernoe obschestvo Moskabelkomplekt
+    day_month_year:
+      day: 5
+      month: 9
+      year: 2002
+    addresses:
+    - address_details: pereulok Lopukhinskiy, bld. 5, str. 4, office 2 floor 2
+      zip_code: '119034'
+  justification: Aktsionernoe obschestvo Moskabelkomplekt has been identified by the
+    Government of the Russian Federation as being part of the Russian military-industrial
+    complex. Moreover, as an employer identified as being active in the Russian military-industrial
+    complex, Aktsionernoe obschestvo Moskabelkomplekt is entitled to receive federal
+    subsidies for the housing costs of its employees.
